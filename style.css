@@ -1,0 +1,119 @@
+*{
+    background-color: #071014;
+}
+.box1{
+    height: 400px;
+    width: 350px;
+    border: 2px solid #d3d3d3;
+    
+    margin: auto;
+    margin-top: 100px;
+    padding: 20px;
+}
+.logo{
+    background-image: url("logo1.png");
+    height: 50px;
+    width:175px;
+    background-size: cover;
+    margin: auto;
+    margin-top: 20px;
+
+}
+.login-form, .password, .submit{
+    display: flex;
+    flex-direction: column;
+    margin-top: 15px;
+}
+.login-form input, .password input{
+    height: 30px;
+    font-size: 14px;
+    padding: 5px;
+    border: 1px solid #d3d3d3;
+    border-radius: 3px;
+}
+.submit button{
+    height: 30px;
+    background-color: #3897f0;
+    color: white;
+    border: none;
+    border-radius: 3px;
+    font-weight: bold;
+
+}
+.forgot-password-container{
+    text-align: center;
+    margin-top: 10px;
+}
+.forgot-password{
+    text-decoration: none;
+    font-size: 12px;
+    color: #00376b;
+}
+.divider{
+    display: flex;
+    align-items: center;
+    margin-top: 20px;
+}
+.line{
+    flex: 1;
+    height: 1px;
+    background-color: #d3d3d3;
+}
+.or-text{
+    margin: 0 10px;
+    font-size: 12px;
+    color: #8e8e8e;
+}
+.facebook-login-container{
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+}
+.facebook-login{
+    background-color: #385185;
+    color: white;
+    border: none;
+    border-radius: 3px;
+    padding: 8px 16px;
+    font-weight: bold;
+}
+.get-app{
+    display: block;
+    text-align: center;
+    margin-top: 20px;
+    font-size: 14px;
+    color: #00376b;
+}
+.signup{
+    text-align: center;
+    margin-left: 15px;
+    margin-top: 80px;
+    font-size: 14px;
+    color: #8e8e8e;
+    border: 2px solid #d3d3d3;
+    padding: 20px 60px 20px 60px;
+    display:inline-block;
+
+}
+.signup-link{
+
+    color: #3897f0;
+    font-weight: bold;
+}
+body{
+    font-family: Arial, sans-serif;
+}
+header{
+    margin-top: 50px;
+}   
+footer{
+    margin-top: 100px;
+    text-align: center;
+    font-size: 12px;
+    color: #8e8e8e;
+    padding-top: 30px;
+}
+footer a{
+    color: #00376b;
+    margin: 0 5px;
+}   
